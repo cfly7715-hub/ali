@@ -1,0 +1,12 @@
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\bin\Debug\ali.exe.config
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\bin\Debug\bin\Debug\MydataBase.mdf
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\bin\Debug\bin\Debug\MydataBase_log.ldf
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\bin\Debug\ali.exe
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\bin\Debug\ali.pdb
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.csprojResolveAssemblyReference.cache
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.Properties.Resources.resources
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.csproj.GenerateResource.Cache
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.exe
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.pdb
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.Foms.FRMCustomer.resources
+C:\Users\Burhan\Desktop\esam\rwr\ali\ali\obj\Debug\ali.Form1.resources
